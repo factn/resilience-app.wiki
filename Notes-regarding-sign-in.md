@@ -15,9 +15,9 @@ We will require that a user has a phone number attached before they can undertak
 
 #### As a new or returning user I can sign in with my Facebook Account so I can get started straight away (59)
 
-We may add other authencation methods, such as 'nextdoor' or 'apple sign in' etc later. 
+Note that this is 'sign in' not register and then login. Once someone signs in we either create a new account or retrieve the one related to that sign-in/auth method. We may add other authencation methods, such as 'nextdoor' or 'apple sign in' etc later. 
 
-We also may add the standard register/sign in workflow via email but for now leaving that off. 
+We also may add the standard register/sign in workflow for email but for now, just too make things easier, leaving that out of scope... 
 
 #### As a new user, I am taken to a 'new user' page after my *first* sign in, so I know that I just created a new account and so I can get introduced to the system (60)
 
