@@ -7,6 +7,7 @@ Welcome to the mutualaidworld_frontend wiki!
 - Getting started for devs [README.md](/README.md)
 - Code merging stuff for devs [CONTRIBUTING.md](/CONTRIBUTING.md)
 - [Staging version of the app](https://mutualaidworld-frontend.herokuapp.com)
+- Just for interest the [original Rails/React app](https://w4gl-uat.herokuapp.com/) originally open sourced to kick off this project
 - [Public home page](http://mutualaid.world)
 
 If you would like more access, so you can comment on the cards in airtable, and/or push code to this repo please just pop over to the slack and ask for access. (But if you are coder and wanna just get started right now you can create a PR as described in [CONTRIBUTING.md](/CONTRIBUTING.md))
