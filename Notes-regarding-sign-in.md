@@ -11,6 +11,8 @@ https://firebase.google.com/docs/auth/web/phone-auth
 
 We will require that a user has a phone number attached before they can undertake missions, but to let people get started easily we also let them sign in via Google or Facebook...
 
+Note: Some mobile providers that offer prepaid plans do not allow SMS messages from anyone other than the mobile provider themselves. We will look into how to SMS them another way such as through an app on their phone like Whatsapp.
+
 #### As a new or returning user I can sign in with my  Google Account so I can get started straight away  (58)
 
 #### As a new or returning user I can sign in with my Facebook Account so I can get started straight away (59)
