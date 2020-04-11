@@ -4,7 +4,7 @@ MutualAid.World is a project to help local organizers serve their communities by
 * Visit the website : www.mutualaid.world <br/>
 * [Join our Slack](https://join.slack.com/t/coronadonor/shared_invite/zt-cwm4b79c-12NHPqGWbzZ1aR5geyME1g) and contribute! 
 
-#### [View the demo](https://mutualaidworld-frontend.herokuapp.com/) !
+#### [View the staging site / demo](https://resilience-app.herokuapp.com) !
  
 # How to help ?
 - [Guide for Developers](https://docs.google.com/document/d/1UwyDcaoka_QzIz5OXeuhfU6BizT3YOmqpwaqYV3A_nQ/edit)
