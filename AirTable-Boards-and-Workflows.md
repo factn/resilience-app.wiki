@@ -12,4 +12,4 @@ The work we have identified is grouped into releases, based on the complexity of
 
 The first three releases are based on the <u>Skateboard, Scooter, Bicycle</u> concept, meaning they are generally sequential; we need to build the skateboard and scooter before we can build the bicycle. We also have a “bucket” for future releases that acts as a sort of backlog.
 
-![1](file:///Users/chachachoco/Desktop/1.png)
+[1](https://imgur.com/rXaUzHf)
