@@ -7,7 +7,7 @@ MutualAid.World is a project to help local organizers serve their communities by
 #### [View the staging site / demo](https://resilience-app.herokuapp.com) !
  
 # How to help ?
-- [Guide for Developers](https://docs.google.com/document/d/1UwyDcaoka_QzIz5OXeuhfU6BizT3YOmqpwaqYV3A_nQ/edit)
+- [Guide for Developers](https://github.com/factn/resilience-app/wiki/Guide-for-Developers)
 - [Guide for Designers](https://docs.google.com/document/d/1x24bXZF86cHCRb3P1dQyCkPUJvEPbZ15kjpAuQil6M0/edit)
     - Code merging stuff for devs [CONTRIBUTING.md](https://github.com/factn/resilience-app/blob/master/CONTRIBUTING.md)
 
