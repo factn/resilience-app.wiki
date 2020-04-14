@@ -32,7 +32,7 @@ Remember, we’re just a group of people volunteering and self-organizing. Leave
 * [Website](https://mutualaid.world/)
 * [Facebook group](https://www.facebook.com/groups/841884169612674/)
 * [Slack](https://app.slack.com/client/T010BELED7Z)
-* Design Process/Current Tasks
+* [Design Process/Current Tasks](https://github.com/factn/resilience-app/wiki/Guide-for-Designers)
 * [What Local Mutual Aid Organizers are Asking For](https://github.com/factn/resilience-app/wiki/MutualAid.world-Local-Organizer-Needs)
 * [Intake interview questionnaire](https://airtable.com/shrAlCROMAob2bu2v)
 
