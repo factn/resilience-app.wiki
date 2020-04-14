@@ -8,7 +8,7 @@ MutualAid.World is a project to help local organizers serve their communities by
  
 # How to help ?
 - [Guide for Developers](https://github.com/factn/resilience-app/wiki/Guide-for-Developers)
-- [Guide for Designers](https://docs.google.com/document/d/1x24bXZF86cHCRb3P1dQyCkPUJvEPbZ15kjpAuQil6M0/edit)
+- [Guide for Designers](https://github.com/factn/resilience-app/wiki/Guide-for-Designers)
     - Code merging stuff for devs [CONTRIBUTING.md](https://github.com/factn/resilience-app/blob/master/CONTRIBUTING.md)
 
 
